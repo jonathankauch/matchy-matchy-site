@@ -15,4 +15,4 @@ Tap a tile to lock in its key (colour, shape, or exact pair), clear every other 
 
 ## Contact
 
-Questions, feedback, or data-removal requests: **[kauch.jonathan@gmail.com](mailto:kauch.jonathan@gmail.com)**
+Questions, feedback, or data-removal requests: **[genji.games08@gmail.com](mailto:genji.games08@gmail.com)**

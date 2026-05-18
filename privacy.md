@@ -48,6 +48,6 @@ You can clear your local data at any time from the in-app **Reset my data** opti
 
 ## Contact
 
-Questions or removal requests: **kauch.jonathan@gmail.com**
+Questions or removal requests: **genji.games08@gmail.com**
 
 By using Matchy Matchy you consent to the data practices described in this policy.

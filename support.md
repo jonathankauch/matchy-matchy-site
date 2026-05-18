@@ -4,7 +4,7 @@ title: Support
 
 # Matchy Matchy — Support
 
-Need help or want to report a bug? Email **[kauch.jonathan@gmail.com](mailto:kauch.jonathan@gmail.com)** and I'll get back to you within a few days.
+Need help or want to report a bug? Email **[genji.games08@gmail.com](mailto:genji.games08@gmail.com)** and I'll get back to you within a few days.
 
 ## Frequently Asked Questions
 

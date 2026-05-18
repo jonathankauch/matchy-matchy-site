@@ -1,0 +1,13 @@
+title: Matchy Matchy
+description: Fast 4x4 colour & shape matching game for iOS and Android.
+theme: jekyll-theme-cayman
+url: https://jonathankauch.github.io
+baseurl: /matchy-matchy-site
+show_downloads: false
+github:
+  is_project_page: true
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
